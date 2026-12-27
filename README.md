@@ -6,6 +6,8 @@ I build software from the first idea to a running server: backend, database, adm
 
 Open to **remote freelance and part-time work**.
 
+[Email](mailto:aamir7.ak@gmail.com) · [Telegram](https://t.me/amor_xo)
+
 ## What I can help with
 
 - **Telegram bots** with admin panels, user management, subscriptions and reminders
@@ -60,4 +62,9 @@ Other private projects I have built or am building:
 
 ## Education
 
-**Computer Engineering**, bachelor's level
+**B.Sc. in Computer Engineering**
+
+## Contact
+
+- **Email:** [aamir7.ak@gmail.com](mailto:aamir7.ak@gmail.com)
+- **Telegram:** [@amor_xo](https://t.me/amor_xo)
