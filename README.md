@@ -1,6 +1,6 @@
 # Hi, I'm Amor
 
-**Computer Engineering student · Python, Go and TypeScript · Bots, web apps and AI integration**
+**Computer Engineering · Python, Go and TypeScript · Bots, web apps and AI integration**
 
 I build software from the first idea to a running server: backend, database, admin panel and a simple installer. Most of my work is Telegram bots, web apps, networking tools and practical uses of AI.
 
@@ -9,10 +9,23 @@ Open to **remote freelance and part-time work**.
 ## What I can help with
 
 - **Telegram bots** with admin panels, user management, subscriptions and reminders
-- **Web apps** with FastAPI, Next.js or React
+- **Web apps** with FastAPI, Node.js, Next.js or React
+- **Real-time apps**: chat, voice and video calls, live notifications
 - **AI integration**: connecting LLM APIs and image models to real products
 - **Monitoring and data collection**: price tracking, alerts, web scraping
 - **Deployment**: Docker, systemd, Nginx and one-command installers for Ubuntu
+
+## Featured: AmoreChat
+
+My own self-hosted messenger, with a web app (PWA) and an Android app. The source code is private.
+
+- Private chats, groups and channels, with voice messages, file sharing and full-text search
+- Voice and video calls, voice channels and screen sharing
+- Works on weak connections, with an offline mode and a message queue
+- Two-factor login, device management and detailed admin roles
+- Admin panel with server health, user limits and automatic backups
+
+`Node.js` `Fastify` `Socket.IO` `React` `SQLite` `LiveKit` `Docker`
 
 ## Open-source projects
 
@@ -28,7 +41,7 @@ Open to **remote freelance and part-time work**.
 
 ## Other work
 
-Private projects I have built or am building:
+Other private projects I have built or am building:
 
 - **Price tracker** for an online store, with personal watchlists and a public Telegram channel (aiogram, Redis, PostgreSQL)
 - **Listing alert bot** that finds new real estate, car and other listings by price, location and keyword (Playwright)
@@ -39,11 +52,12 @@ Private projects I have built or am building:
 ## Tech stack
 
 **Languages:** Python, Go, TypeScript, JavaScript, SQL  
-**Web:** FastAPI, Next.js, React, Tailwind CSS  
+**Web:** FastAPI, Node.js, Fastify, Next.js, React, Tailwind CSS  
+**Real-time:** Socket.IO, LiveKit  
 **Data:** PostgreSQL, SQLite, Redis  
 **AI:** LLM APIs, ONNX Runtime, image classification  
 **Tools:** Docker, Git, Linux, Nginx, GitHub Actions
 
 ## Education
 
-**B.Sc. in Computer Engineering** (in progress)
+**Computer Engineering**, bachelor's level
