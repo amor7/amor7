@@ -37,6 +37,7 @@ My own self-hosted messenger, with a web app (PWA) and an Android app. The sourc
 | [**pol**](https://github.com/amor7/pol) | Forwards TCP and UDP ports between two servers through an encrypted tunnel, managed from a simple command line | Go |
 | [**Histoscope**](https://github.com/amor7/anilogy) | Identifies tissue types from microscope images and shows the most likely matches | Python, FastAPI, ONNX Runtime, SQLite |
 | [**wordle-fa**](https://github.com/amor7/wordle-fa) | Persian word-guessing game with a full admin panel, word bank and statistics | Next.js, TypeScript, Prisma |
+| [**order-bot**](https://github.com/amor7/order-bot) | Takes orders for cafes and small shops in Persian, Turkish and English, with an admin panel inside Telegram | Python, aiogram, SQLite, Docker |
 | [**university-group-bot**](https://github.com/amor7/university-group-bot) | Lets only registered students write in a university Telegram group | Python, Docker |
 | [**pic2pdf-bot**](https://github.com/amor7/pic2pdf-bot) | Turns images into a PDF without losing quality | Python |
 | [**monitorVPN**](https://github.com/amor7/monitorVPN) | Checks server delay and reports outages on a live Telegram dashboard | Python, systemd |
