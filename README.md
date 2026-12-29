@@ -11,6 +11,7 @@ Open to **remote freelance and part-time work**.
 ## What I can help with
 
 - **Telegram bots** with admin panels, user management, subscriptions and reminders
+- **Business websites**: shops, garages, clinics and estate agents. [Try five live samples](https://amor7.github.io/website-samples/)
 - **Web apps** with FastAPI, Node.js, Next.js or React
 - **Real-time apps**: chat, voice and video calls, live notifications
 - **AI integration**: connecting LLM APIs and image models to real products
@@ -36,6 +37,7 @@ My own self-hosted messenger, with a web app (PWA) and an Android app. The sourc
 | [**gozarDNS**](https://github.com/amor7/gozarDNS) | Smart DNS gateway with customer plans, an admin console and a customer portal | Go, React, TypeScript, SQLite |
 | [**pol**](https://github.com/amor7/pol) | Forwards TCP and UDP ports between two servers through an encrypted tunnel, managed from a simple command line | Go |
 | [**Histoscope**](https://github.com/amor7/anilogy) | Identifies tissue types from microscope images and shows the most likely matches | Python, FastAPI, ONNX Runtime, SQLite |
+| [**website-samples**](https://github.com/amor7/website-samples) | Five sample websites for small businesses, [live here](https://amor7.github.io/website-samples/) | HTML, CSS, JavaScript |
 | [**wordle-fa**](https://github.com/amor7/wordle-fa) | Persian word-guessing game with a full admin panel, word bank and statistics | Next.js, TypeScript, Prisma |
 | [**order-bot**](https://github.com/amor7/order-bot) | Takes orders for cafes and small shops in Persian, Turkish and English, with an admin panel inside Telegram | Python, aiogram, SQLite, Docker |
 | [**university-group-bot**](https://github.com/amor7/university-group-bot) | Lets only registered students write in a university Telegram group | Python, Docker |
